@@ -1,4 +1,4 @@
-"""Install the pinned ThaiScan OCR runtime using Python 3.12."""
+"""Install the pinned OpenThai OCR runtime using Python 3.12."""
 import argparse
 import hashlib
 import os
@@ -37,7 +37,8 @@ def verify(model):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--target", type=Path, default=Path(__file__).parent / "ThaiScan")
+    parser.add_argument("--target", type=Path, default=Path(__file__).parent / "runtime",
+                        help="Installation folder (default: runtime next to install.py)")
     parser.add_argument("--verify-only", action="store_true")
     args = parser.parse_args()
     root = args.target.resolve()
@@ -75,4 +76,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-
