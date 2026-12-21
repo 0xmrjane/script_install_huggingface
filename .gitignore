@@ -1,0 +1,6 @@
+ThaiScan/
+env/
+model/
+__pycache__/
+*.log
+.env
